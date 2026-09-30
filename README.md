@@ -1,7 +1,7 @@
 my name is actualy **idktoast**, but that was taken.
 i make **minecraft bedrock addons** and random web stuff.
 
-[![GitHub Commits Badge](https://ghcommits.com/api/badge/xyztoast.svg)](https://ghcommits.com/u/xyztoast)
+<a href="https://ghcommits.com/u/xyztoast"><img src="https://ghcommits.com/api/badge/xyztoast.svg" alt="GitHub Commits Badge" /></a>
 
 ### website
 https://hello.mcbcode.com
