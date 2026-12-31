@@ -18,4 +18,4 @@ prove your site is legit to all of it's users.
 <img src="img/github.svg" alt="github.com" width="60"> <img src="img/vscode.svg" alt="vscode.dev" width="60"> <img src="img/cloudflare.svg" alt="cloudflare.com" width="60"> <img src="img/stripe.svg" alt="stripe.com" width="60"> <img src="img/claude.svg" alt="claude.ai" width="60">
 
 ##### languages
-html - css - markdown - mcfunction - kotlin - javascript - java
+html - css - markdown - mcfunction - kotlin - javascript - java - [nobelium](https://github.com/xyztoast/nobelium) - sqlite
